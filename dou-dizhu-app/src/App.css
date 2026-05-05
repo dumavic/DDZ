@@ -1,0 +1,109 @@
+@reference "tailwindcss";
+
+/* Root layout */
+.app {
+  @apply min-h-screen bg-green-700 text-white flex flex-col;
+}
+
+  /* Loading screen */
+  .loading {
+    @apply min-h-screen flex items-center justify-center bg-green-800 text-white;
+  }
+
+  /* Player bars */
+  .player {
+    @apply flex justify-center py-4;
+  }
+
+  .opponent {
+    @apply bg-green-800 px-6 py-2 rounded-xl;
+  }
+
+  /* Table */
+  .table {
+    @apply flex-1 flex flex-col items-center justify-center bg-green-900 m-4 rounded-2xl p-4;
+  }
+
+  .table-cards {
+    @apply flex gap-2 flex-wrap justify-center mb-3;
+  }
+
+  .empty {
+    @apply text-gray-400;
+  }
+
+  .turn {
+    @apply text-sm text-gray-300;
+  }
+
+  /* Cards */
+  .card {
+    @apply w-12 h-16 rounded-lg flex items-center justify-center font-bold transition-all;
+  }
+
+  .table-card {
+    @apply bg-white text-black;
+  }
+
+  .hand-card {
+    @apply bg-white text-black hover:-translate-y-1;
+  }
+
+  .hand-card.selected {
+    @apply bg-yellow-300 -translate-y-2;
+  }
+
+  /* Hand area */
+  .hand-area {
+    @apply bg-green-800 p-4 border-t border-green-600;
+  }
+
+  .hand {
+    @apply flex justify-center gap-2 flex-wrap mb-4;
+  }
+
+  /* Controls */
+  .controls {
+    @apply flex justify-center gap-4;
+  }
+
+  .btn {
+    @apply px-6 py-2 rounded-xl;
+  }
+
+  .btn.play {
+    @apply bg-blue-500 hover:bg-blue-600 disabled:opacity-50;
+  }
+
+  .btn.pass {
+    @apply bg-gray-500 hover:bg-gray-600;
+  }
+
+  .game-header {
+    @apply flex items-center justify-between bg-green-800 px-4 py-3 border-b border-green-600;
+  }
+
+  .turn-label,
+  .phase-label {
+    @apply text-sm text-green-100;
+  }
+
+  .player-panel {
+    @apply px-4 py-3 border-b border-green-700;
+  }
+
+  .player-title {
+    @apply text-sm font-semibold mb-2 text-green-100;
+  }
+
+  .player-count {
+    @apply font-normal text-green-200;
+  }
+
+  .player-hand {
+    @apply flex flex-wrap gap-2 justify-center;
+  }
+
+  .selection-count {
+    @apply mt-3 text-center text-sm text-green-100;
+  }
